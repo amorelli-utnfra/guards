@@ -1,0 +1,11 @@
+<div class="login-container">
+	<h2>Iniciar Sesión</h2>
+	<form class="login-form">
+		<button type="button" (click)="loginUser()">Acceso rápido Usuario</button>
+		<button type="button" (click)="loginAdmin()">Acceso rápido Admin</button>
+		@if (mensaje) {
+			<div class="login-mensaje">{{ mensaje }}</div>
+		}
+		
+	</form>
+</div>

@@ -1,0 +1,59 @@
+
+.padre-container {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: flex-start;
+	min-height: 100vh;
+	background: linear-gradient(135deg, #f3f8ff 0%, #e0f7fa 100%);
+	padding: 32px 0;
+}
+
+.padre-card {
+	background: #fff;
+	border-radius: 16px;
+	box-shadow: 0 4px 24px rgba(0,0,0,0.08), 0 1.5px 4px rgba(0,0,0,0.04);
+	padding: 32px 24px;
+	min-width: 320px;
+	max-width: 420px;
+	width: 100%;
+	margin-top: 16px;
+}
+
+.padre-header {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin-bottom: 18px;
+	font-size: 1.1rem;
+	color: #1976d2;
+}
+
+.padre-link {
+	color: #1976d2;
+	text-decoration: underline;
+	font-weight: 600;
+	cursor: pointer;
+	transition: color 0.2s;
+}
+.padre-link:hover {
+	color: #0d47a1;
+}
+
+.padre-hijo-slot {
+	min-height: 80px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background: #f6f8fa;
+	border-radius: 10px;
+	border: 1px dashed #bdbdbd;
+	padding: 18px 8px;
+	font-size: 1rem;
+	color: #757575;
+}
+
+.padre-placeholder {
+    color: #bdbdbd;
+    font-style: italic;
+}

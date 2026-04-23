@@ -1,0 +1,18 @@
+
+
+<div class="padre-container">
+	<h2>Componente Padre</h2>
+	<div class="padre-card">
+		<div class="padre-header">
+			<span>Rutea a hijo:</span>
+			<a routerLink="hijo" class="padre-link">Hijo</a>
+		</div>
+		<div class="padre-hijo-slot">
+			<router-outlet (activate)="onActivateChild()" (deactivate)="onDeactivateChild()"></router-outlet>
+			@if (!hijoVisible) {
+				<div class="padre-placeholder">Solo podrás visualizar el componente hijo si estás logueado como <b>admin</b>.</div>
+			}
+	
+		</div>
+	</div>
+</div>
